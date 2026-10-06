@@ -9,9 +9,9 @@ module
 public import HexBasic.ArrayDecEq
 public import HexBasic.ExactDiv
 public import HexBasic.ExtTreeMap
+public import HexBasic.Kernel
 public import HexBasic.Fold
 public import HexBasic.List
-public import HexBasic.ModuleBoundaryTests
 public import HexBasic.OfFn
 public import HexBasic.Sort
 public import HexBasic.Rand

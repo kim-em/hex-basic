@@ -8,3 +8,7 @@ leanOptions = [
 
 [[lean_lib]]
 name = "HexBasic"
+
+[[lean_lib]]
+name = "HexBasicTests"
+globs = ["HexBasic.ModuleBoundaryTests"]
